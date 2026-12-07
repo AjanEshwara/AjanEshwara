@@ -2,12 +2,6 @@
 <h3 align="center">Data Scientist and Software Engineer</h3>
 🚀 Dedicated to building a successful professional career in Data Science.
 
-  - ✈️ Travel enthusiast.
-
-  - 🎸 Music lover.
-
-  - 🏒 Hockey player.
-    
 🖥️ Let's code, create, and connect!
 
 
